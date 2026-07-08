@@ -16,9 +16,9 @@ import shutil
 # ============================================
 # 🔐 إعدادات الأمان والبيئة
 # ============================================
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "8833086519:AAEa7-o5z2MGaFeKlzSzY0c1xN7G8M8YGXk")
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "8833086519:AAFEZw7FPHJ6iJZc5tisB313iUO6jjjkWXU")
 OWNER_ID = 8539408138
-OWNER_USERNAME = "Mkdkdkd8484849bot"
+OWNER_USERNAME = "Mkdkdkd8484849"
 
 bot = telebot.TeleBot(BOT_TOKEN)
 
